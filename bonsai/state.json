@@ -4,7 +4,7 @@
   "kind": "user",
   "seed": "0487a73183aeb732",
   "planted": "2026-02-22",
-  "last_grown": "2026-12-31",
+  "last_grown": "2027-01-01",
   "trunk": {
     "height": 9,
     "girth": 2,
@@ -56,7 +56,14 @@
       "pruned": null
     }
   ],
-  "year_cache": {},
+  "year_cache": {
+    "2026": {
+      "R_kgDOVoA3wQ": 3,
+      "R_kgDOVoB8HQ": 28,
+      "R_kgDOVsRNBQ": 12,
+      "R_kgDOVslquw": 3
+    }
+  },
   "history": [
     {
       "date": "2026-11-09",
@@ -86,7 +93,7 @@
   "vitals": {
     "phase": "growing",
     "streak_days": 0,
-    "idle_days": 48,
+    "idle_days": 49,
     "commits_total": 46,
     "stars_total": 2,
     "public_repos": 4,
